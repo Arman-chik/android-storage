@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Файлы</string>
+    <string name="file_name">Имя файла</string>
+    <string name="default_file_name" translatable="false">example.txt</string>
+    <string name="file_text">Содержимое текстового файла</string>
+    <string name="save_text">Сохранить текст</string>
+    <string name="import_file">Выбрать файл и сохранить копию</string>
+    <string name="saved_files">Файлы во внутреннем хранилище</string>
+    <string name="read_file">Прочитать файл</string>
+    <string name="open_file">Открыть в другом приложении</string>
+    <string name="invalid_file_name">Введите имя файла без разделителей пути</string>
+    <string name="file_saved">Сохранён файл %1$s</string>
+    <string name="file_read">%1$s (размер %2$d байт)</string>
+    <string name="empty_file">Файл пуст</string>
+    <string name="text_preview">Начало файла\n%1$s</string>
+    <string name="binary_preview">Первые байты (HEX)\n%1$s</string>
+    <string name="no_viewer">Нет приложения для открытия этого файла</string>
+    <string name="file_error">Не удалось записать или прочитать файл</string>
+</resources>
